@@ -77,26 +77,16 @@ window.redlineViews = (() => {
   }
 
   function home() {
-    const signal = products[0];
-    const featured = [signal, products[2], products[4]];
+    const featured = [products[0], products[2], products[4]];
     return `<section class="hero">
+      <img class="hero-art" src="assets/images/hero-wide.jpg" alt="" width="2172" height="724" fetchpriority="high">
       <div class="shell hero-inner">
         <div class="hero-copy">
           <p class="eyebrow">${icon('wave')} Cybersecurity &amp; electronics hardware</p>
           <h1>Gear for the <em>security bench.</em></h1>
           <p>Build with development boards, connect with network gear, and test your work with bench instruments.</p>
-          <div class="button-row"><a href="#/products" class="button primary">Explore products</a><a href="${productLink('signal-one')}" class="button hero-secondary">Meet Signal One</a></div>
+          <a href="#/products" class="button primary">Explore products</a>
         </div>
-        <a class="hero-display" href="${productLink(signal.id)}" aria-label="View ${signal.name}">
-          <div class="hero-media">
-            <img src="assets/images/hero.jpg" alt="Signal One electronics tester standing on a red-lit workbench" width="1536" height="1024" fetchpriority="high">
-          </div>
-          <div class="hero-readout">
-            <span class="hero-symbol">${icon('wave')}</span>
-            <span class="hero-product"><strong>${signal.name}</strong><span>${signal.type}</span></span>
-            <span class="hero-price">${money(signal.price)}</span>
-          </div>
-        </a>
       </div>
     </section>
     <nav class="category-strip" aria-label="Shop by category"><div class="shell category-grid">
@@ -186,7 +176,9 @@ window.redlineViews = (() => {
     return `<section class="shell page-space">
       ${pageHeading('About Redline Supply')}
       <div class="bench-panel about-panel">
-        <div class="bench-photo">${photo(products[0], true)}</div>
+        <div class="bench-photo about-photo">
+          <img src="assets/images/about-workbench.jpg" alt="Oscilloscope, development boards, and probe leads arranged on a dark electronics workbench" width="1254" height="1254" decoding="async">
+        </div>
         <div class="bench-copy"><h2>Hardware for hands-on work</h2>
           <p>Redline Supply brings development, connectivity, authentication, and test tools together in one shop. Look up the connector, supported platform, and box contents on each product page before choosing a tool.</p>
           <p>Whether you’re setting up a first breadboard or maintaining an electronics bench, start with the task and choose the gear that fits it.</p>
